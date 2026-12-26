@@ -10,7 +10,7 @@
 ## Files
 
 - `Kanneer.sty`: tabla and bass. Loaded and looped correctly on a PSR-I500.
-- `Kanneer2.sty`: tabla, bass, guitar and strings. Passes the structure check; not yet tested on a keyboard.
+- `Kanneer2.sty`: tabla, bass, guitar and strings. Tested and working on a PSR-I500.
 - `preview-kanneer.wav` and `preview-kanneer2.wav`: the rhythm and accompaniment only, with computer-made sounds. Your keyboard will sound different.
 
 ## How to count

@@ -7,7 +7,7 @@ Free accompaniment styles for students who practise on a **Yamaha PSR-I500**. Lo
 | Song | Rhythm | Files | Tested on a keyboard |
 |---|---|---|---|
 | [Kanneer Poovinte](styles/kanneer-poovinte/) | 5/8 | `Kanneer.sty` (tabla and bass) | Yes, PSR-I500 |
-| | | `Kanneer2.sty` (adds guitar and strings) | Not yet |
+| | | `Kanneer2.sty` (adds guitar and strings) | Yes, PSR-I500 |
 
 ## Load a style
 
