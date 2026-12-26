@@ -1,0 +1,15 @@
+# Keep recordings, sheet music and other people's files out of this project
+*.mp3
+*.m4a
+*.mp4
+*.zip
+*.pdf
+*.jpg
+*.jpeg
+*.png
+*.webp
+*.wav
+!styles/**/preview-*.wav
+
+__pycache__/
+.venv/
